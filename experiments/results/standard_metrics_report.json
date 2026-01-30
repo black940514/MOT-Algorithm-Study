@@ -1,0 +1,1011 @@
+{
+  "metadata": {
+    "total_runs": 22,
+    "unique_trackers": 6,
+    "generated_at": "2026-01-27T23:34:29.903691"
+  },
+  "tracker_metrics": {
+    "sort": {
+      "tracker_info": {
+        "name": "sort",
+        "type": "motion_only",
+        "year": 2016
+      },
+      "statistics": {
+        "id_metrics": {
+          "unique_ids": {
+            "mean": 69,
+            "median": 58,
+            "min": 58,
+            "max": 113,
+            "std": 24.596747752497688
+          },
+          "id_switches_estimate": {
+            "mean": 64,
+            "median": 53,
+            "min": 53,
+            "max": 108,
+            "std": 24.596747752497688
+          },
+          "fragmentation_score": {
+            "mean": 0.9221999999999999,
+            "median": 0.9138,
+            "min": 0.9138,
+            "max": 0.9558,
+            "std": 0.01878297101099825
+          }
+        },
+        "track_quality": {
+          "avg_length_frames": {
+            "mean": 178.956,
+            "median": 71.14,
+            "min": 71.14,
+            "max": 467.95,
+            "std": 172.89988412373214
+          },
+          "max_length_frames": {
+            "mean": 925.8,
+            "median": 400,
+            "min": 400,
+            "max": 2229,
+            "std": 806.6772588836257
+          },
+          "continuity": {
+            "mean": 0.39106,
+            "median": 0.259,
+            "min": 0.259,
+            "max": 0.7771,
+            "std": 0.22441548074943493
+          },
+          "survival_rate_30f": {
+            "mean": 0.5627599999999999,
+            "median": 0.4483,
+            "min": 0.4483,
+            "max": 0.7965,
+            "std": 0.162756406939942
+          },
+          "coverage_rate": {
+            "mean": 3.222,
+            "median": 3.15,
+            "min": 3.15,
+            "max": 3.51,
+            "std": 0.1609968943799848
+          }
+        },
+        "performance": {
+          "avg_fps": {
+            "mean": 27.64,
+            "median": 28.08,
+            "min": 23.72,
+            "max": 31.74,
+            "std": 3.3416088939311845
+          },
+          "latency_mean_ms": {
+            "mean": 36.612,
+            "median": 35.62,
+            "min": 31.5,
+            "max": 42.16,
+            "std": 4.4748262536103
+          },
+          "latency_p50_ms": {
+            "mean": 35.924,
+            "median": 35.34,
+            "min": 30.85,
+            "max": 40.45,
+            "std": 4.060145317596403
+          },
+          "latency_p95_ms": {
+            "mean": 40.878,
+            "median": 38.46,
+            "min": 35.51,
+            "max": 49.42,
+            "std": 5.990210346891001
+          },
+          "latency_p99_ms": {
+            "mean": 44.194,
+            "median": 41.19,
+            "min": 37.62,
+            "max": 56.31,
+            "std": 7.677853215580514
+          }
+        }
+      },
+      "derived_metrics": {
+        "fragmentation_rate": 0.927536231884058,
+        "stability_score": 0.19329876863253403,
+        "realtime_score": 92.13333333333334,
+        "identity_score": 7.246376811594201,
+        "overall_score": 36.3375137836137
+      },
+      "num_runs": 5
+    },
+    "bytetrack": {
+      "tracker_info": {
+        "name": "bytetrack",
+        "type": "motion_only",
+        "year": 2021
+      },
+      "statistics": {
+        "id_metrics": {
+          "unique_ids": {
+            "mean": 42.25,
+            "median": 22.0,
+            "min": 11,
+            "max": 114,
+            "std": 48.944696682412214
+          },
+          "id_switches_estimate": {
+            "mean": 37.25,
+            "median": 17.0,
+            "min": 6,
+            "max": 109,
+            "std": 48.944696682412214
+          },
+          "fragmentation_score": {
+            "mean": 0.7239,
+            "median": 0.6970000000000001,
+            "min": 0.5455,
+            "max": 0.9561,
+            "std": 0.21063010231208645
+          }
+        },
+        "track_quality": {
+          "avg_length_frames": {
+            "mean": 396.51,
+            "median": 372.55,
+            "min": 372.55,
+            "max": 468.39,
+            "std": 47.91999999999999
+          },
+          "max_length_frames": {
+            "mean": 1410.25,
+            "median": 1275.0,
+            "min": 1275,
+            "max": 1816,
+            "std": 270.5
+          },
+          "continuity": {
+            "mean": 0.60005,
+            "median": 0.5602,
+            "min": 0.3524,
+            "max": 0.9274,
+            "std": 0.23921022135351994
+          },
+          "survival_rate_30f": {
+            "mean": 0.898925,
+            "median": 0.9091,
+            "min": 0.8684,
+            "max": 0.9091,
+            "std": 0.020350000000000035
+          },
+          "coverage_rate": {
+            "mean": 3.2325,
+            "median": 3.13,
+            "min": 3.13,
+            "max": 3.54,
+            "std": 0.20500000000000007
+          }
+        },
+        "performance": {
+          "avg_fps": {
+            "mean": 28.235,
+            "median": 27.85,
+            "min": 25.13,
+            "max": 32.11,
+            "std": 3.5714562856067555
+          },
+          "latency_mean_ms": {
+            "mean": 35.84,
+            "median": 36.215,
+            "min": 31.14,
+            "max": 39.79,
+            "std": 4.4902041527455445
+          },
+          "latency_p50_ms": {
+            "mean": 35.3375,
+            "median": 35.675,
+            "min": 30.42,
+            "max": 39.58,
+            "std": 4.480657503834304
+          },
+          "latency_p95_ms": {
+            "mean": 40.0725,
+            "median": 40.17,
+            "min": 35.19,
+            "max": 44.76,
+            "std": 4.920083840749058
+          },
+          "latency_p99_ms": {
+            "mean": 46.33,
+            "median": 42.94,
+            "min": 38.12,
+            "max": 61.32,
+            "std": 10.898189452075668
+          }
+        }
+      },
+      "derived_metrics": {
+        "fragmentation_rate": 0.8816568047337278,
+        "stability_score": 0.2811629143768835,
+        "realtime_score": 94.11666666666666,
+        "identity_score": 11.834319526627224,
+        "overall_score": 41.40361524195739
+      },
+      "num_runs": 4
+    },
+    "ocsort": {
+      "tracker_info": {
+        "name": "ocsort",
+        "type": "motion_only",
+        "year": 2022
+      },
+      "statistics": {
+        "id_metrics": {
+          "unique_ids": {
+            "mean": 32.25,
+            "median": 22.0,
+            "min": 22,
+            "max": 63,
+            "std": 20.5
+          },
+          "id_switches_estimate": {
+            "mean": 27.25,
+            "median": 17.0,
+            "min": 17,
+            "max": 58,
+            "std": 20.5
+          },
+          "fragmentation_score": {
+            "mean": 0.809675,
+            "median": 0.7727,
+            "min": 0.7727,
+            "max": 0.9206,
+            "std": 0.07394999999999996
+          }
+        },
+        "track_quality": {
+          "avg_length_frames": {
+            "mean": 415.1275,
+            "median": 335.365,
+            "min": 167.68,
+            "max": 822.1,
+            "std": 314.01566429877346
+          },
+          "max_length_frames": {
+            "mean": 1683.25,
+            "median": 1462.0,
+            "min": 731,
+            "max": 3078,
+            "std": 1157.4012196871633
+          },
+          "continuity": {
+            "mean": 0.6212,
+            "median": 0.45795,
+            "min": 0.3922,
+            "max": 1.1767,
+            "std": 0.3754856854794867
+          },
+          "survival_rate_30f": {
+            "mean": 0.779575,
+            "median": 0.75,
+            "min": 0.6818,
+            "max": 0.9365,
+            "std": 0.12279691567787851
+          },
+          "coverage_rate": {
+            "mean": 2.9675000000000002,
+            "median": 2.81,
+            "min": 2.81,
+            "max": 3.44,
+            "std": 0.31499999999999995
+          }
+        },
+        "performance": {
+          "avg_fps": {
+            "mean": 30.0625,
+            "median": 30.46,
+            "min": 26.06,
+            "max": 33.27,
+            "std": 3.0606793908106975
+          },
+          "latency_mean_ms": {
+            "mean": 33.5375,
+            "median": 32.855000000000004,
+            "min": 30.06,
+            "max": 38.38,
+            "std": 3.5677105170309633
+          },
+          "latency_p50_ms": {
+            "mean": 33.2425,
+            "median": 32.57,
+            "min": 29.84,
+            "max": 37.99,
+            "std": 3.494771094077551
+          },
+          "latency_p95_ms": {
+            "mean": 37.51,
+            "median": 38.230000000000004,
+            "min": 32.42,
+            "max": 41.16,
+            "std": 3.8282546066495273
+          },
+          "latency_p99_ms": {
+            "mean": 41.935,
+            "median": 42.55,
+            "min": 34.53,
+            "max": 48.11,
+            "std": 6.125653706612326
+          }
+        }
+      },
+      "derived_metrics": {
+        "fragmentation_rate": 0.8449612403100775,
+        "stability_score": 0.24662260507945938,
+        "realtime_score": 100.0,
+        "identity_score": 15.503875968992254,
+        "overall_score": 43.600228539980684
+      },
+      "num_runs": 4
+    },
+    "strongsort": {
+      "tracker_info": {
+        "name": "strongsort",
+        "type": "motion_reid",
+        "year": 2023
+      },
+      "statistics": {
+        "id_metrics": {
+          "unique_ids": {
+            "mean": 27,
+            "median": 27.0,
+            "min": 14,
+            "max": 40,
+            "std": 18.384776310850235
+          },
+          "id_switches_estimate": {
+            "mean": 22,
+            "median": 22.0,
+            "min": 9,
+            "max": 35,
+            "std": 18.384776310850235
+          },
+          "fragmentation_score": {
+            "mean": 0.75895,
+            "median": 0.75895,
+            "min": 0.6429,
+            "max": 0.875,
+            "std": 0.16411948391339767
+          }
+        },
+        "track_quality": {
+          "avg_length_frames": {
+            "mean": 1073.055,
+            "median": 1073.055,
+            "min": 829.93,
+            "max": 1316.18,
+            "std": 343.8306723519588
+          },
+          "max_length_frames": {
+            "mean": 4168.5,
+            "median": 4168.5,
+            "min": 2481,
+            "max": 5856,
+            "std": 2386.485386504598
+          },
+          "continuity": {
+            "mean": 1.0742,
+            "median": 1.0742,
+            "min": 0.8441,
+            "max": 1.3043,
+            "std": 0.3254105407020492
+          },
+          "survival_rate_30f": {
+            "mean": 0.9268000000000001,
+            "median": 0.9268000000000001,
+            "min": 0.925,
+            "max": 0.9286,
+            "std": 0.0025455844122715264
+          },
+          "coverage_rate": {
+            "mean": 3.22,
+            "median": 3.22,
+            "min": 2.95,
+            "max": 3.49,
+            "std": 0.3818376618407357
+          }
+        },
+        "performance": {
+          "avg_fps": {
+            "mean": 13.52,
+            "median": 13.52,
+            "min": 13.24,
+            "max": 13.8,
+            "std": 0.39597979746446693
+          },
+          "latency_mean_ms": {
+            "mean": 73.97,
+            "median": 73.97,
+            "min": 72.44,
+            "max": 75.5,
+            "std": 2.163746750430837
+          },
+          "latency_p50_ms": {
+            "mean": 72.185,
+            "median": 72.185,
+            "min": 71.9,
+            "max": 72.47,
+            "std": 0.4030508652763273
+          },
+          "latency_p95_ms": {
+            "mean": 108.1,
+            "median": 108.1,
+            "min": 94.65,
+            "max": 121.55,
+            "std": 19.021172413918123
+          },
+          "latency_p99_ms": {
+            "mean": 125.095,
+            "median": 125.095,
+            "min": 105.98,
+            "max": 144.21,
+            "std": 27.032692244761712
+          }
+        }
+      },
+      "derived_metrics": {
+        "fragmentation_rate": 0.8148148148148148,
+        "stability_score": 0.2574199352284995,
+        "realtime_score": 45.06666666666666,
+        "identity_score": 18.518518518518523,
+        "overall_score": 28.650005464262392
+      },
+      "num_runs": 2
+    },
+    "deepocsort": {
+      "tracker_info": {
+        "name": "deepocsort",
+        "type": "motion_reid",
+        "year": 2023
+      },
+      "statistics": {
+        "id_metrics": {
+          "unique_ids": {
+            "mean": 38,
+            "median": 38.0,
+            "min": 27,
+            "max": 49,
+            "std": 15.556349186104045
+          },
+          "id_switches_estimate": {
+            "mean": 33,
+            "median": 33.0,
+            "min": 22,
+            "max": 44,
+            "std": 15.556349186104045
+          },
+          "fragmentation_score": {
+            "mean": 0.8564,
+            "median": 0.8564,
+            "min": 0.8148,
+            "max": 0.898,
+            "std": 0.05883128419472079
+          }
+        },
+        "track_quality": {
+          "avg_length_frames": {
+            "mean": 751.98,
+            "median": 751.98,
+            "min": 430.33,
+            "max": 1073.63,
+            "std": 454.8817923373061
+          },
+          "max_length_frames": {
+            "mean": 3898.5,
+            "median": 3898.5,
+            "min": 2757,
+            "max": 5040,
+            "std": 1614.324781448888
+          },
+          "continuity": {
+            "mean": 0.9313,
+            "median": 0.9313,
+            "min": 0.7139,
+            "max": 1.1487,
+            "std": 0.30745002845991093
+          },
+          "survival_rate_30f": {
+            "mean": 0.87495,
+            "median": 0.87495,
+            "min": 0.8519,
+            "max": 0.898,
+            "std": 0.03259762261269986
+          },
+          "coverage_rate": {
+            "mean": 3.22,
+            "median": 3.22,
+            "min": 2.95,
+            "max": 3.49,
+            "std": 0.3818376618407357
+          }
+        },
+        "performance": {
+          "avg_fps": {
+            "mean": 14.655000000000001,
+            "median": 14.655000000000001,
+            "min": 13.66,
+            "max": 15.65,
+            "std": 1.4071424945612296
+          },
+          "latency_mean_ms": {
+            "mean": 68.56,
+            "median": 68.56,
+            "min": 63.92,
+            "max": 73.2,
+            "std": 6.561950929411162
+          },
+          "latency_p50_ms": {
+            "mean": 69.105,
+            "median": 69.105,
+            "min": 63.84,
+            "max": 74.37,
+            "std": 7.445834405894346
+          },
+          "latency_p95_ms": {
+            "mean": 76.505,
+            "median": 76.505,
+            "min": 72.04,
+            "max": 80.97,
+            "std": 6.3144635559958635
+          },
+          "latency_p99_ms": {
+            "mean": 87.59,
+            "median": 87.59,
+            "min": 87.43,
+            "max": 87.75,
+            "std": 0.22627416997969038
+          }
+        }
+      },
+      "derived_metrics": {
+        "fragmentation_rate": 0.868421052631579,
+        "stability_score": 0.1928895729126587,
+        "realtime_score": 48.85,
+        "identity_score": 13.157894736842103,
+        "overall_score": 25.704845082116602
+      },
+      "num_runs": 2
+    },
+    "botsort": {
+      "tracker_info": {
+        "name": "botsort",
+        "type": "motion_reid",
+        "year": 2022
+      },
+      "statistics": {
+        "id_metrics": {
+          "unique_ids": {
+            "mean": 26.5,
+            "median": 23.0,
+            "min": 23,
+            "max": 37,
+            "std": 7.0
+          },
+          "id_switches_estimate": {
+            "mean": 21.5,
+            "median": 18.0,
+            "min": 18,
+            "max": 32,
+            "std": 7.0
+          },
+          "fragmentation_score": {
+            "mean": 0.803175,
+            "median": 0.7826,
+            "min": 0.7826,
+            "max": 0.8649,
+            "std": 0.04115000000000002
+          }
+        },
+        "track_quality": {
+          "avg_length_frames": {
+            "mean": 590.505,
+            "median": 365.045,
+            "min": 182.52,
+            "max": 1449.41,
+            "std": 597.903206687058
+          },
+          "max_length_frames": {
+            "mean": 4452.5,
+            "median": 2570.0,
+            "min": 1285,
+            "max": 11385,
+            "std": 4777.8194119633
+          },
+          "continuity": {
+            "mean": 0.84965,
+            "median": 0.78245,
+            "min": 0.4584,
+            "max": 1.3753,
+            "std": 0.4649132428027119
+          },
+          "survival_rate_30f": {
+            "mean": 0.781475,
+            "median": 0.7803,
+            "min": 0.6957,
+            "max": 0.8696,
+            "std": 0.09906302286928258
+          },
+          "coverage_rate": {
+            "mean": 3.29,
+            "median": 3.2,
+            "min": 3.2,
+            "max": 3.56,
+            "std": 0.17999999999999994
+          }
+        },
+        "performance": {
+          "avg_fps": {
+            "mean": 29.924999999999997,
+            "median": 30.665,
+            "min": 25.54,
+            "max": 32.83,
+            "std": 3.537442579039269
+          },
+          "latency_mean_ms": {
+            "mean": 33.7875,
+            "median": 32.765,
+            "min": 30.46,
+            "max": 39.16,
+            "std": 4.164031500040954
+          },
+          "latency_p50_ms": {
+            "mean": 33.1125,
+            "median": 31.995,
+            "min": 29.79,
+            "max": 38.67,
+            "std": 4.001686102965434
+          },
+          "latency_p95_ms": {
+            "mean": 37.43,
+            "median": 36.455,
+            "min": 33.84,
+            "max": 42.97,
+            "std": 4.417276687432351
+          },
+          "latency_p99_ms": {
+            "mean": 49.0775,
+            "median": 46.614999999999995,
+            "min": 35.88,
+            "max": 67.2,
+            "std": 13.206756793399355
+          }
+        }
+      },
+      "derived_metrics": {
+        "fragmentation_rate": 0.8113207547169812,
+        "stability_score": 0.13262324536777093,
+        "realtime_score": 99.75,
+        "identity_score": 18.867924528301884,
+        "overall_score": 41.45086717235388
+      },
+      "num_runs": 4
+    }
+  },
+  "rankings": {
+    "id_consistency": [
+      [
+        "botsort",
+        {
+          "fragmentation_rate": 0.8113207547169812,
+          "stability_score": 0.13262324536777093,
+          "realtime_score": 99.75,
+          "identity_score": 18.867924528301884,
+          "overall_score": 41.45086717235388
+        }
+      ],
+      [
+        "strongsort",
+        {
+          "fragmentation_rate": 0.8148148148148148,
+          "stability_score": 0.2574199352284995,
+          "realtime_score": 45.06666666666666,
+          "identity_score": 18.518518518518523,
+          "overall_score": 28.650005464262392
+        }
+      ],
+      [
+        "ocsort",
+        {
+          "fragmentation_rate": 0.8449612403100775,
+          "stability_score": 0.24662260507945938,
+          "realtime_score": 100.0,
+          "identity_score": 15.503875968992254,
+          "overall_score": 43.600228539980684
+        }
+      ],
+      [
+        "deepocsort",
+        {
+          "fragmentation_rate": 0.868421052631579,
+          "stability_score": 0.1928895729126587,
+          "realtime_score": 48.85,
+          "identity_score": 13.157894736842103,
+          "overall_score": 25.704845082116602
+        }
+      ],
+      [
+        "bytetrack",
+        {
+          "fragmentation_rate": 0.8816568047337278,
+          "stability_score": 0.2811629143768835,
+          "realtime_score": 94.11666666666666,
+          "identity_score": 11.834319526627224,
+          "overall_score": 41.40361524195739
+        }
+      ],
+      [
+        "sort",
+        {
+          "fragmentation_rate": 0.927536231884058,
+          "stability_score": 0.19329876863253403,
+          "realtime_score": 92.13333333333334,
+          "identity_score": 7.246376811594201,
+          "overall_score": 36.3375137836137
+        }
+      ]
+    ],
+    "stability": [
+      [
+        "bytetrack",
+        {
+          "fragmentation_rate": 0.8816568047337278,
+          "stability_score": 0.2811629143768835,
+          "realtime_score": 94.11666666666666,
+          "identity_score": 11.834319526627224,
+          "overall_score": 41.40361524195739
+        }
+      ],
+      [
+        "strongsort",
+        {
+          "fragmentation_rate": 0.8148148148148148,
+          "stability_score": 0.2574199352284995,
+          "realtime_score": 45.06666666666666,
+          "identity_score": 18.518518518518523,
+          "overall_score": 28.650005464262392
+        }
+      ],
+      [
+        "ocsort",
+        {
+          "fragmentation_rate": 0.8449612403100775,
+          "stability_score": 0.24662260507945938,
+          "realtime_score": 100.0,
+          "identity_score": 15.503875968992254,
+          "overall_score": 43.600228539980684
+        }
+      ],
+      [
+        "sort",
+        {
+          "fragmentation_rate": 0.927536231884058,
+          "stability_score": 0.19329876863253403,
+          "realtime_score": 92.13333333333334,
+          "identity_score": 7.246376811594201,
+          "overall_score": 36.3375137836137
+        }
+      ],
+      [
+        "deepocsort",
+        {
+          "fragmentation_rate": 0.868421052631579,
+          "stability_score": 0.1928895729126587,
+          "realtime_score": 48.85,
+          "identity_score": 13.157894736842103,
+          "overall_score": 25.704845082116602
+        }
+      ],
+      [
+        "botsort",
+        {
+          "fragmentation_rate": 0.8113207547169812,
+          "stability_score": 0.13262324536777093,
+          "realtime_score": 99.75,
+          "identity_score": 18.867924528301884,
+          "overall_score": 41.45086717235388
+        }
+      ]
+    ],
+    "speed": [
+      [
+        "ocsort",
+        {
+          "mean": 30.0625,
+          "median": 30.46,
+          "min": 26.06,
+          "max": 33.27,
+          "std": 3.0606793908106975,
+          "overall_score": 43.600228539980684
+        }
+      ],
+      [
+        "botsort",
+        {
+          "mean": 29.924999999999997,
+          "median": 30.665,
+          "min": 25.54,
+          "max": 32.83,
+          "std": 3.537442579039269,
+          "overall_score": 41.45086717235388
+        }
+      ],
+      [
+        "bytetrack",
+        {
+          "mean": 28.235,
+          "median": 27.85,
+          "min": 25.13,
+          "max": 32.11,
+          "std": 3.5714562856067555,
+          "overall_score": 41.40361524195739
+        }
+      ],
+      [
+        "sort",
+        {
+          "mean": 27.64,
+          "median": 28.08,
+          "min": 23.72,
+          "max": 31.74,
+          "std": 3.3416088939311845,
+          "overall_score": 36.3375137836137
+        }
+      ],
+      [
+        "deepocsort",
+        {
+          "mean": 14.655000000000001,
+          "median": 14.655000000000001,
+          "min": 13.66,
+          "max": 15.65,
+          "std": 1.4071424945612296,
+          "overall_score": 25.704845082116602
+        }
+      ],
+      [
+        "strongsort",
+        {
+          "mean": 13.52,
+          "median": 13.52,
+          "min": 13.24,
+          "max": 13.8,
+          "std": 0.39597979746446693,
+          "overall_score": 28.650005464262392
+        }
+      ]
+    ],
+    "overall": [
+      [
+        "ocsort",
+        {
+          "fragmentation_rate": 0.8449612403100775,
+          "stability_score": 0.24662260507945938,
+          "realtime_score": 100.0,
+          "identity_score": 15.503875968992254,
+          "overall_score": 43.600228539980684
+        }
+      ],
+      [
+        "botsort",
+        {
+          "fragmentation_rate": 0.8113207547169812,
+          "stability_score": 0.13262324536777093,
+          "realtime_score": 99.75,
+          "identity_score": 18.867924528301884,
+          "overall_score": 41.45086717235388
+        }
+      ],
+      [
+        "bytetrack",
+        {
+          "fragmentation_rate": 0.8816568047337278,
+          "stability_score": 0.2811629143768835,
+          "realtime_score": 94.11666666666666,
+          "identity_score": 11.834319526627224,
+          "overall_score": 41.40361524195739
+        }
+      ],
+      [
+        "sort",
+        {
+          "fragmentation_rate": 0.927536231884058,
+          "stability_score": 0.19329876863253403,
+          "realtime_score": 92.13333333333334,
+          "identity_score": 7.246376811594201,
+          "overall_score": 36.3375137836137
+        }
+      ],
+      [
+        "strongsort",
+        {
+          "fragmentation_rate": 0.8148148148148148,
+          "stability_score": 0.2574199352284995,
+          "realtime_score": 45.06666666666666,
+          "identity_score": 18.518518518518523,
+          "overall_score": 28.650005464262392
+        }
+      ],
+      [
+        "deepocsort",
+        {
+          "fragmentation_rate": 0.868421052631579,
+          "stability_score": 0.1928895729126587,
+          "realtime_score": 48.85,
+          "identity_score": 13.157894736842103,
+          "overall_score": 25.704845082116602
+        }
+      ]
+    ]
+  },
+  "category_analysis": {
+    "motion_only": {
+      "count": 3,
+      "trackers": [
+        "sort",
+        "bytetrack",
+        "ocsort"
+      ],
+      "average_metrics": {
+        "fragmentation_rate": 0.8847180923092878,
+        "stability_score": 0.24036142936295898,
+        "fps": 28.645833333333332,
+        "overall_score": 40.447119188517256
+      },
+      "best_tracker": "ocsort"
+    },
+    "motion_reid": {
+      "count": 3,
+      "trackers": [
+        "strongsort",
+        "deepocsort",
+        "botsort"
+      ],
+      "average_metrics": {
+        "fragmentation_rate": 0.8315188740544583,
+        "stability_score": 0.19431091783630972,
+        "fps": 19.366666666666667,
+        "overall_score": 31.935239239577626
+      },
+      "best_tracker": "botsort"
+    }
+  },
+  "executive_summary": {
+    "key_findings": [
+      "OCSORT achieves the highest overall score (43.60/100)",
+      "BOTSORT has the best ID consistency with fragmentation rate of 0.811",
+      "BYTETRACK provides the most stable tracks with stability score of 0.281",
+      "OCSORT is the fastest at 30.06 FPS"
+    ],
+    "tradeoff_analysis": [
+      "Motion-only trackers (sort, bytetrack, ocsort) are 28.6 FPS vs ReID trackers at 19.4 FPS",
+      "ReID trackers achieve 16.8% identity preservation vs 11.5% for motion-only"
+    ],
+    "recommendations": {
+      "real_time_applications": {
+        "recommended": "ocsort",
+        "reason": "Highest FPS (30.06) with acceptable tracking quality"
+      },
+      "identity_critical_applications": {
+        "recommended": "botsort",
+        "reason": "Best ID consistency (fragmentation rate: 0.811)"
+      },
+      "balanced_applications": {
+        "recommended": "ocsort",
+        "reason": "Best overall score (43.60/100) balancing speed, accuracy, and stability"
+      },
+      "long_term_tracking": {
+        "recommended": "bytetrack",
+        "reason": "Highest stability score (0.281)"
+      }
+    }
+  }
+}

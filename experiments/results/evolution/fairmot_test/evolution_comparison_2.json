@@ -1,0 +1,33 @@
+{
+  "fairmot": {
+    "tracker_info": {
+      "name": "fairmot",
+      "type": "joint_det_reid",
+      "year": 2020
+    },
+    "video": "2.mp4",
+    "id_metrics": {
+      "unique_ids": 0,
+      "id_switches_estimate": 0,
+      "fragmentation_score": 0
+    },
+    "track_quality": {
+      "avg_length_frames": 0.0,
+      "max_length_frames": 0,
+      "continuity": 0.0,
+      "survival_rate_30f": 0.0,
+      "coverage_rate": 0.0
+    },
+    "performance": {
+      "avg_fps": 4.74,
+      "latency_mean_ms": 211.1,
+      "latency_p50_ms": 183.91,
+      "latency_p95_ms": 259.86,
+      "latency_p99_ms": 299.68
+    },
+    "frames": {
+      "total": 1311,
+      "processed": 1311
+    }
+  }
+}

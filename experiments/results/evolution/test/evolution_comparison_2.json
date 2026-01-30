@@ -1,0 +1,33 @@
+{
+  "sort": {
+    "tracker_info": {
+      "name": "sort",
+      "type": "motion_only",
+      "year": 2016
+    },
+    "video": "2.mp4",
+    "id_metrics": {
+      "unique_ids": 58,
+      "id_switches_estimate": 53,
+      "fragmentation_score": 0.9138
+    },
+    "track_quality": {
+      "avg_length_frames": 71.14,
+      "max_length_frames": 400,
+      "continuity": 0.259,
+      "survival_rate_30f": 0.4483,
+      "coverage_rate": 3.15
+    },
+    "performance": {
+      "avg_fps": 31.74,
+      "latency_mean_ms": 31.5,
+      "latency_p50_ms": 30.85,
+      "latency_p95_ms": 35.51,
+      "latency_p99_ms": 38.83
+    },
+    "frames": {
+      "total": 1311,
+      "processed": 1311
+    }
+  }
+}

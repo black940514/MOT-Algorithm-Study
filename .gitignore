@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+# Generated outputs
+output/
+*.mp4
+*.avi
+
+# Large files
+*.7z
+*.zip
+*.tar.gz
+
+# Model cache
+.cache/
+*.pt
+!yolo11n.pt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+.env.local
+
+# OMC (oh-my-claudecode) state
+.omc/
+
+# Ruff cache
+.ruff_cache/
+
+# Coverage artifacts
+coverage.xml
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+external/FairMOT
+.omc/
+models/fairmot_dla34.pth

@@ -1,0 +1,44 @@
+{
+  "botsort": {
+    "tracker_name": "botsort",
+    "video_name": "1.mp4",
+    "total_frames": 15075,
+    "unique_track_ids": 37,
+    "avg_fps": 31.77,
+    "id_switches_estimate": 32,
+    "latency": {
+      "mean_ms": 31.47,
+      "p50_ms": 30.94,
+      "p95_ms": 35.39,
+      "p99_ms": 45.4
+    }
+  },
+  "deepocsort": {
+    "tracker_name": "deepocsort",
+    "video_name": "1.mp4",
+    "total_frames": 15075,
+    "unique_track_ids": 49,
+    "avg_fps": 15.58,
+    "id_switches_estimate": 44,
+    "latency": {
+      "mean_ms": 64.2,
+      "p50_ms": 64.29,
+      "p95_ms": 72.23,
+      "p99_ms": 87.51
+    }
+  },
+  "ocsort": {
+    "tracker_name": "ocsort",
+    "video_name": "1.mp4",
+    "total_frames": 15075,
+    "unique_track_ids": 63,
+    "avg_fps": 31.02,
+    "id_switches_estimate": 58,
+    "latency": {
+      "mean_ms": 32.24,
+      "p50_ms": 31.6,
+      "p95_ms": 36.44,
+      "p99_ms": 44.42
+    }
+  }
+}

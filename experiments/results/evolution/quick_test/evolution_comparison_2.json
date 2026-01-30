@@ -1,0 +1,126 @@
+{
+  "sort": {
+    "tracker_info": {
+      "name": "sort",
+      "type": "motion_only",
+      "year": 2016
+    },
+    "video": "2.mp4",
+    "id_metrics": {
+      "unique_ids": 58,
+      "id_switches_estimate": 53,
+      "fragmentation_score": 0.9138
+    },
+    "track_quality": {
+      "avg_length_frames": 71.14,
+      "max_length_frames": 400,
+      "continuity": 0.259,
+      "survival_rate_30f": 0.4483,
+      "coverage_rate": 3.15
+    },
+    "performance": {
+      "avg_fps": 29.79,
+      "latency_mean_ms": 33.57,
+      "latency_p50_ms": 33.43,
+      "latency_p95_ms": 36.28,
+      "latency_p99_ms": 37.62
+    },
+    "frames": {
+      "total": 1311,
+      "processed": 1311
+    }
+  },
+  "bytetrack": {
+    "tracker_info": {
+      "name": "bytetrack",
+      "type": "motion_only",
+      "year": 2021
+    },
+    "video": "2.mp4",
+    "id_metrics": {
+      "unique_ids": 11,
+      "id_switches_estimate": 6,
+      "fragmentation_score": 0.5455
+    },
+    "track_quality": {
+      "avg_length_frames": 372.55,
+      "max_length_frames": 1275,
+      "continuity": 0.5602,
+      "survival_rate_30f": 0.9091,
+      "coverage_rate": 3.13
+    },
+    "performance": {
+      "avg_fps": 32.11,
+      "latency_mean_ms": 31.14,
+      "latency_p50_ms": 30.42,
+      "latency_p95_ms": 35.19,
+      "latency_p99_ms": 38.12
+    },
+    "frames": {
+      "total": 1311,
+      "processed": 1311
+    }
+  },
+  "ocsort": {
+    "tracker_info": {
+      "name": "ocsort",
+      "type": "motion_only",
+      "year": 2022
+    },
+    "video": "2.mp4",
+    "id_metrics": {
+      "unique_ids": 22,
+      "id_switches_estimate": 17,
+      "fragmentation_score": 0.7727
+    },
+    "track_quality": {
+      "avg_length_frames": 167.68,
+      "max_length_frames": 731,
+      "continuity": 0.3922,
+      "survival_rate_30f": 0.6818,
+      "coverage_rate": 2.81
+    },
+    "performance": {
+      "avg_fps": 33.27,
+      "latency_mean_ms": 30.06,
+      "latency_p50_ms": 29.84,
+      "latency_p95_ms": 32.42,
+      "latency_p99_ms": 34.53
+    },
+    "frames": {
+      "total": 1311,
+      "processed": 1311
+    }
+  },
+  "botsort": {
+    "tracker_info": {
+      "name": "botsort",
+      "type": "motion_reid",
+      "year": 2022
+    },
+    "video": "2.mp4",
+    "id_metrics": {
+      "unique_ids": 23,
+      "id_switches_estimate": 18,
+      "fragmentation_score": 0.7826
+    },
+    "track_quality": {
+      "avg_length_frames": 182.52,
+      "max_length_frames": 1285,
+      "continuity": 0.4584,
+      "survival_rate_30f": 0.6957,
+      "coverage_rate": 3.2
+    },
+    "performance": {
+      "avg_fps": 32.83,
+      "latency_mean_ms": 30.46,
+      "latency_p50_ms": 29.79,
+      "latency_p95_ms": 33.84,
+      "latency_p99_ms": 44.55
+    },
+    "frames": {
+      "total": 1311,
+      "processed": 1311
+    }
+  }
+}

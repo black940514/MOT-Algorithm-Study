@@ -1,0 +1,2 @@
+# Placeholder for video_2 ground truth
+# Generate GT using: python tools/generate_pseudo_gt.py --video input_video/2.mp4 --output data/gt/video_2/gt.txt

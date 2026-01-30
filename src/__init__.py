@@ -1,0 +1,5 @@
+"""Human Detection, Tracking, and Occlusion Handling Solution."""
+
+from __future__ import annotations
+
+__version__: str = "1.0.0"

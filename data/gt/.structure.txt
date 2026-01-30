@@ -1,0 +1,37 @@
+Ground Truth Directory Structure
+=================================
+
+data/gt/
+├── README.md                 # Methodology and format documentation
+├── EXAMPLE_gt.txt           # Sample MOT format file
+├── video_2/                 # Per-video GT directory
+│   └── .gitkeep            # Placeholder (run generate_pseudo_gt.py to create gt.txt)
+└── .structure.txt          # This file
+
+Usage:
+------
+1. Generate GT for video_2:
+   python tools/generate_pseudo_gt.py --video input_video/2.mp4 --output data/gt/video_2/gt.txt
+
+2. Verify generated GT:
+   python tools/generate_pseudo_gt.py --verify data/gt/video_2/gt.txt
+
+3. Use in evaluation:
+   from experiments.metrics_evaluation import MOTMetrics
+   evaluator = MOTMetrics(gt_path="data/gt/video_2/gt.txt")
+   metrics = evaluator.evaluate_tracking_file("output/predictions.txt")
+
+MOT Format:
+-----------
+frame_id,track_id,x,y,w,h,conf,class,visibility
+1,1,734.50,312.30,88.20,245.70,1,-1,-1
+1,2,456.10,298.90,82.40,238.50,1,-1,-1
+
+Fields:
+- frame_id: Frame number (1-indexed)
+- track_id: Unique track ID (1-indexed)
+- x,y: Top-left corner
+- w,h: Box width/height
+- conf: Confidence (1.0 for GT)
+- class: Object class (-1 for GT)
+- visibility: Visibility ratio (-1 for GT)

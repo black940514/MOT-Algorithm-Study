@@ -1,0 +1,25 @@
+# BoT-SORT Configuration for Occlusion Handling
+# Optimized for dance video with frequent person crossings
+
+tracker_type: botsort  # Tracker backend: botsort|bytetrack
+
+# Detection thresholds
+track_high_thresh: 0.5   # First-stage match threshold (raised for cleaner tracks)
+track_low_thresh: 0.1    # Second-stage threshold for low-score matches
+new_track_thresh: 0.6    # Start a new track if no match >= this
+
+# Track buffer - INCREASED for long occlusions
+track_buffer: 120        # Frames to keep lost tracks alive (default: 30, increased for occlusion)
+
+# Matching
+match_thresh: 0.8        # Association similarity threshold (IoU/cost)
+fuse_score: true         # Fuse detection score with motion/IoU for matching
+
+# BoT-SORT specifics
+gmc_method: sparseOptFlow  # Global motion compensation: sparseOptFlow|orb|none
+
+# ReID model settings - CRITICAL for occlusion handling
+proximity_thresh: 0.5    # Min IoU to consider tracks proximate for ReID
+appearance_thresh: 0.25  # Min appearance similarity for ReID (lowered for better matching)
+with_reid: true          # Enable ReID model use
+model: auto              # ReID model: "auto" uses detector features if available
