@@ -122,7 +122,6 @@ class PersonTracker:
 
         # VideoWriter 초기화 (결과 영상 저장용)
         # fourcc 코덱: mp4v 사용 (호환성이 좋음)
-        # TODO: H.264(avc1)로 바꾸면 파일 크기 줄어드는데 설치 복잡해서 일단 보류
         writer: cv2.VideoWriter | None = None
         if save and output_path:
             fourcc = cv2.VideoWriter_fourcc(*"mp4v")
@@ -368,9 +367,7 @@ class PersonTracker:
         Returns:
             BGR 색상 튜플 리스트
         """
-        # OpenCV는 BGR 순서임 주의! (RGB 아님)
-        # 처음에 RGB로 했다가 색깔 이상해서 한참 헤맸음...
-        # TODO: 색상 더 추가하면 좋을 듯 (지금은 10개뿐)
+        # OpenCV uses BGR order (not RGB)
         return [
             (255, 0, 0),      # Blue (파랑)
             (0, 255, 0),      # Green (초록)
